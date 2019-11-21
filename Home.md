@@ -145,4 +145,4 @@
 
 ## 이미지 첨부
 
-![예시 이미지](./web1/Ilrb1kzRoCPQQUtsw3rpfANOc304[1].gif)
+![예시 이미지](/치코리타.gif)
