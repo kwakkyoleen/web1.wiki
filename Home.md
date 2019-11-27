@@ -152,3 +152,8 @@
 
 Issues 탭의 text area에 이미지를 업로드 한 후 나타나는 주소를 이용하면 편하게 이미지를 사용할 수 있다.
 
+## 수식
+
+h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
